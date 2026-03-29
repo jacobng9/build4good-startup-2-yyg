@@ -1,0 +1,253 @@
+Product Requirements Document (PRD)
+Thewconverts LLC Website
+1. Overview
+
+Product Name: Thewconverts LLC Website
+Type: Marketing + Light E-commerce (Front-end focused)
+
+Goal:
+Design and develop a visually compelling, high-conversion website that positions Thewconverts LLC as the premium destination for OEM truck upgrades and factory-style conversion kits.
+
+This is a design-first build prioritizing branding, clarity, and user experience over complex backend functionality.
+
+2. Objectives
+Primary Goals
+Communicate value proposition within 3 seconds
+Drive users to:
+Purchase products
+Submit inquiries
+Follow on social media
+Establish trust and premium brand perception
+Success Metrics
+Conversion rate (form submissions)
+Click-through rate on CTAs
+Time on site
+Social media engagement (follows/clicks)
+3. Target Audience
+Demographics
+Age: 18–40
+Occupation: Blue-collar workers, business owners, enthusiasts
+Interests: Trucks, customization, OEM upgrades
+User Personas
+
+1. The Builder
+
+Wants full high-trim conversions
+Values OEM authenticity and perfect fitment
+
+2. The Daily Driver
+
+Wants small upgrades (lighting, interior)
+Prioritizes reliability and ease of install
+
+3. The DIY Enthusiast
+
+Interested in plug-and-play kits
+Wants clear installation pathways
+4. Value Proposition
+
+Headline:
+Your #1 Source for OEM Parts & Factory-Style Conversion Kits
+
+Core Promise:
+
+Genuine OEM parts only
+Factory-level fit and finish
+Plug-and-play solutions
+Complete conversion capabilities
+5. Key Features
+5.1 Core Pages
+Home Page
+Hero section with headline and primary CTA
+Value propositions (OEM, fitment, plug-and-play, conversions)
+“How It Works” section (6-step process)
+Featured products
+Customer builds gallery
+Call-to-action sections
+About Page
+Founder story (Matthew Garza)
+Mission and vision
+Brand philosophy
+Trust-building content
+Shop / Products Page
+Grid layout for products
+Easily modifiable structure for new items
+Product cards include:
+Image
+Title
+Short description
+CTA (View / Buy)
+5.2 Functional Features
+Email Capture
+Placement: Hero section and footer
+Purpose: Collect leads for updates and product drops
+Contact Form
+
+Fields:
+
+Name
+Email
+Vehicle info (optional: year/trim)
+Message
+FAQ Section
+
+Topics:
+
+Fitment and compatibility
+Installation requirements
+OEM authenticity
+Warranty
+Customer Builds Gallery
+Grid layout (Instagram-style)
+Visual showcase of builds
+Hover or scroll animations
+Dark Mode
+Default theme: Dark
+Optional toggle
+Must maintain premium aesthetic
+Animations
+Smooth scrolling
+Fade-in effects
+Hover states
+Microinteractions on buttons
+6. User Flow
+Primary Conversion Flow
+User lands on homepage
+Immediately understands value proposition
+Scrolls through builds and credibility sections
+Clicks primary CTA (Shop or Contact)
+Converts via purchase or inquiry
+7. Design Requirements
+Visual Style
+Minimal
+Bold
+Premium
+Industrial
+Color Palette
+Black (#000000)
+White (#FFFFFF)
+Grey tones
+Optional accent color (e.g., electric blue or metallic tone)
+Typography
+Clean sans-serif fonts only
+No decorative or script fonts
+High readability and strong hierarchy
+UI Principles
+High contrast
+Clear visual hierarchy
+Large, high-quality imagery
+Grid-based layout
+8. Content Structure
+Homepage Sections
+Hero
+Value Propositions
+How It Works
+Featured Products
+Customer Builds
+Call-to-Action Banner
+Email Capture
+Footer
+9. Call-To-Actions (CTAs)
+Primary CTAs
+Shop Now
+Start Your Build
+Secondary CTAs
+View Builds
+Contact Us
+Follow on Social Media (@thewconverts)
+10. Technical Requirements
+Frontend
+Framework: React or Next.js (recommended)
+Fully responsive design
+Fast load times
+Performance
+Optimized images
+Lazy loading
+Smooth animations without performance issues
+Scalability
+Modular component structure
+Easy product updates
+Prepared for future backend integration
+11. Legal & Compliance
+
+Include in footer or dedicated page:
+Legal & Disclaimers
+The following disclaimers should be included in the website footer or a dedicated legal/terms page.
+
+Fitment & Compatibility
+
+Compatibility depends on the customer's specific vehicle configuration. Buyers must verify fitment before purchase. We are not responsible if a part does not work due to undocumented factory options or prior modifications.
+
+Installation & Use
+
+Professional installation is recommended. We are not responsible for damage, injury, or malfunctions resulting from improper installation or misuse of our products.
+
+No Manufacturer Affiliation
+
+Thewconverts LLC is not affiliated with, endorsed by, or sponsored by Ford or any other vehicle manufacturer. All manufacturer names and trademarks are used for identification purposes only.
+
+Warranty
+
+All parts are inspected and tested prior to shipment. Items that arrive defective or non-functional are eligible for warranty consideration. Proof of failure may be required. Warranty does not cover damage caused by improper installation, misuse, modification, or failure to follow provided instructions. Professional installation is strongly recommended for complex components. Except for verified defective items, all sales are final and non-returnable.
+
+Limitation of Liability
+
+To the fullest extent permitted by law, Thewconverts LLC shall not be liable for any indirect, incidental, special, or consequential damages arising from the use of, inability to use, or installation of our products — including but not limited to loss of use, loss of income, vehicle downtime, property damage, or personal injury. Our total liability shall not exceed the original purchase price of the product in question.
+
+Programming & Electronic Modifications
+
+Some upgrades for modern trucks may require programming, calibration, or additional modules. These are not included unless explicitly specified in the product listing.
+
+Confidentiality & Privacy
+
+We do not publicly disclose sensitive business information including supplier identities, sourcing channels, wholesale pricing, proprietary processes, or custom harness designs. All customer information — including personal details, VINs, addresses, and payment data — is used solely for order fulfillment and support, and will not be shared without consent except as required by law.
+Fitment & Compatibility Disclaimer
+Installation & Use Disclaimer
+No Manufacturer Affiliation
+Warranty Policy
+Limitation of Liability
+Programming & Electronic Modifications Disclaimer
+Privacy & Confidentiality Policy
+12. Risks & Considerations
+Incorrect fitment expectations → emphasize disclaimers clearly
+Overcomplicated UI → maintain minimal design
+Trust barrier → highlight OEM authenticity and founder credibility
+13. Future Enhancements (Out of Scope)
+Full e-commerce backend
+VIN-based compatibility checker
+Customer accounts
+Appointment booking system
+Inventory management system
+14. Deliverables
+Multi-page website:
+Home
+About
+Shop
+Responsive design
+Interactive UI
+Dummy product listings
+Functional or mock forms
+15. Timeline (Suggested)
+Day 1–2: Wireframes and branding direction
+Day 3–5: UI design
+Day 6–8: Development
+Day 9: Polish and animations
+Day 10: Final delivery
+16. Summary
+
+The website should present Thewconverts LLC as a premium automotive brand built for serious truck enthusiasts.
+
+It should communicate:
+
+Trust
+Quality
+OEM authenticity
+High-end customization
+
+The final experience should make users feel confident that this is the best place to upgrade and transform their truck.
+
+Primary Call-to-Actions
+Purchase
+Follow on social (Instagram / TikTok @thewconverts)
+Check out Work & Book Appointments
+Headline: "Your #1 Source for OEM Parts & Factory-Style Conversion Kits" — Upgrade your truck with genuine OEM parts and factory-style conversion kits designed for perfect fit, full functionality, and a clean, high-end finish.

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop — Thewconverts LLC | OEM Parts & Conversion Kits</title>
+  <meta name="description" content="Browse genuine OEM F-150 parts and factory-style conversion kits. Front-end kits, interior swaps, exterior upgrades, and more. Shop Thewconverts now." />
+  <link rel="icon" type="image/png" href="/images/logo.png" />
+  <link rel="stylesheet" href="/src/styles/index.css" />
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="nav" id="main-nav">
+    <div class="container">
+      <div class="nav__inner">
+        <a href="/" class="nav__logo" id="nav-logo">
+          <img src="/images/logo.png" alt="Thewconverts Logo" />
+        </a>
+        <ul class="nav__links" id="nav-links">
+          <li><a href="/" class="nav__link">Home</a></li>
+          <li><a href="/shop.html" class="nav__link nav__link--active">Shop</a></li>
+          <li><a href="/about.html" class="nav__link">About</a></li>
+        </ul>
+        <div class="nav__cta">
+          <a href="/shop.html" class="btn btn--primary" id="nav-cta">Shop Now</a>
+          <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <div class="nav__mobile" id="mobile-menu">
+    <a href="/">Home</a>
+    <a href="/shop.html">Shop</a>
+    <a href="/about.html">About</a>
+    <a href="/shop.html" class="btn btn--primary btn--lg" style="margin-top: 1rem;">Shop Now</a>
+  </div>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero" id="shop-hero">
+    <div class="page-hero__bg"></div>
+    <div class="container" style="position: relative; z-index: 1;">
+      <p class="label reveal">Shop</p>
+      <h1 class="headline reveal reveal--delay-1">OEM Parts &amp;<br />Conversion Kits</h1>
+      <p class="subtitle reveal reveal--delay-2" style="max-width: 600px; margin: 0 auto;">Browse our full catalog of genuine OEM components and factory-style upgrade kits for your F-150.</p>
+    </div>
+  </section>
+
+  <!-- ========== SHOP ========== -->
+  <section class="section section--lg" id="shop">
+    <div class="container">
+      <!-- Filter Bar -->
+      <div class="filter-bar reveal">
+        <button class="filter-btn filter-btn--active" data-filter="all" id="filter-all">All</button>
+        <button class="filter-btn" data-filter="exterior" id="filter-exterior">Front End</button>
+        <button class="filter-btn" data-filter="interior" id="filter-interior">Interior</button>
+        <button class="filter-btn" data-filter="exterior-parts" id="filter-parts">Exterior</button>
+        <button class="filter-btn" data-filter="emblems" id="filter-emblems">Emblems</button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid">
+        <!-- Product 1: Shelby Front-End Kit -->
+        <div class="product-card reveal" data-category="exterior">
+          <div class="product-card__image">
+            <span class="product-card__badge">Popular</span>
+            <img src="/images/products/product-1.jpeg" alt="Shelby Front-End Conversion Kit" loading="lazy" />
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Front End</span>
+            <h3 class="product-card__title">Shelby-Style Front-End Conversion Kit</h3>
+            <p class="product-card__desc">Complete front-end transformation including hood, grille assembly, and front bumper. Designed for factory fitment on 2021+ F-150 models. All components are genuine OEM-quality with perfect alignment.</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="from">Starting at</span>
+                $4,500
+              </div>
+              <a href="/about.html#contact" class="btn btn--ghost">Inquire <span class="arrow">→</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2: Fender Emblems -->
+        <div class="product-card reveal reveal--delay-1" data-category="emblems">
+          <div class="product-card__image">
+            <img src="/images/products/product-2.jpeg" alt="F-150 King Ranch & Limited Fender Emblems" loading="lazy" />
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Emblems</span>
+            <h3 class="product-card__title">F-150 King Ranch / Limited Fender Emblems</h3>
+            <p class="product-card__desc">Genuine chrome OEM fender emblems for F-150. Available in King Ranch and Limited variants. Direct bolt-on replacement — no drilling, no modification. Sold as a set.</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="from">Starting at</span>
+                $150
+              </div>
+              <a href="/about.html#contact" class="btn btn--ghost">Inquire <span class="arrow">→</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3: King Ranch Interior -->
+        <div class="product-card reveal reveal--delay-2" data-category="interior">
+          <div class="product-card__image">
+            <span class="product-card__badge">Best Seller</span>
+            <img src="/images/products/product-3.jpeg" alt="King Ranch Interior Conversion Kit" loading="lazy" />
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Interior</span>
+            <h3 class="product-card__title">King Ranch Interior Conversion Kit</h3>
+            <p class="product-card__desc">Complete King Ranch premium leather interior swap. Includes front and rear seats, center console, and door panel trim. Genuine OEM components pulled from factory vehicles. Professional installation recommended.</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="from">Starting at</span>
+                $5,500
+              </div>
+              <a href="/about.html#contact" class="btn btn--ghost">Inquire <span class="arrow">→</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4: Door Handles -->
+        <div class="product-card reveal reveal--delay-3" data-category="exterior-parts">
+          <div class="product-card__image">
+            <img src="/images/products/product-4.jpeg" alt="F-150 OEM Door Handle Set" loading="lazy" />
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Exterior</span>
+            <h3 class="product-card__title">F-150 OEM Door Handle Set</h3>
+            <p class="product-card__desc">Genuine Ford exterior door handle assemblies. Available in textured black, chrome, and body-color options. Complete set of four with passive entry compatibility. Direct plug-and-play swap.</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="from">Starting at</span>
+                $400
+              </div>
+              <a href="/about.html#contact" class="btn btn--ghost">Inquire <span class="arrow">→</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5: Raptor Interior -->
+        <div class="product-card reveal reveal--delay-4" data-category="interior">
+          <div class="product-card__image">
+            <span class="product-card__badge">Premium</span>
+            <img src="/images/products/product-5.jpeg" alt="Raptor Interior Conversion Kit" loading="lazy" />
+          </div>
+          <div class="product-card__body">
+            <span class="product-card__category">Interior</span>
+            <h3 class="product-card__title">Raptor Interior Conversion Kit</h3>
+            <p class="product-card__desc">Complete Raptor interior swap — sport bolstered seats with branded headrests, carbon-fiber accent center console, and matching trim pieces. Genuine OEM components. May require programming for heated/cooled seat functionality.</p>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="from">Starting at</span>
+                $6,800
+              </div>
+              <a href="/about.html#contact" class="btn btn--ghost">Inquire <span class="arrow">→</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CUSTOM QUOTE CTA ========== -->
+  <section class="cta-banner" id="shop-cta">
+    <div class="cta-banner__bg"></div>
+    <div class="cta-banner__inner container reveal">
+      <p class="label mb-4">Can't Find What You Need?</p>
+      <h2 class="headline">Request a Custom Quote</h2>
+      <p class="subtitle">We source specific OEM parts for any F-150 model year and trim. Tell us what you're looking for.</p>
+      <a href="/about.html#contact" class="btn btn--primary btn--lg" id="shop-custom-cta">Get a Quote</a>
+    </div>
+  </section>
+
+  <!-- ========== EMAIL CAPTURE ========== -->
+  <section class="section email-capture" id="email-capture">
+    <div class="container">
+      <div class="email-capture__inner reveal">
+        <p class="label mb-4">Stay Updated</p>
+        <h2 class="headline">New Parts Dropping Soon</h2>
+        <p class="subtitle">Be the first to know when new products hit the shop.</p>
+        <form class="email-form" id="email-form">
+          <input
+            type="email"
+            class="email-form__input"
+            placeholder="Enter your email"
+            required
+            aria-label="Email address"
+            id="shop-email-input"
+          />
+          <button type="submit" class="btn btn--primary" id="shop-email-submit">Subscribe</button>
+        </form>
+        <p class="email-form__success" id="shop-email-success">✓ You're in. We'll keep you posted.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="main-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="/images/logo.png" alt="Thewconverts Logo" />
+          <p>Your #1 source for OEM parts and factory-style conversion kits. Premium truck upgrades with genuine components and perfect fitment.</p>
+          <div class="footer__social">
+            <a href="https://www.instagram.com/thewconvert" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="https://www.tiktok.com/@thewconvert" target="_blank" rel="noopener" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Navigate</h4>
+          <ul class="footer__links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/shop.html">Shop</a></li>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Products</h4>
+          <ul class="footer__links">
+            <li><a href="/shop.html">Front End Kits</a></li>
+            <li><a href="/shop.html">Interior Conversions</a></li>
+            <li><a href="/shop.html">Exterior Parts</a></li>
+            <li><a href="/shop.html">Emblems &amp; Badges</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact</h4>
+          <ul class="footer__links">
+            <li><a href="/about.html#contact">Get in Touch</a></li>
+            <li><a href="https://www.instagram.com/thewconvert" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.tiktok.com/@thewconvert" target="_blank" rel="noopener">TikTok</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <div class="footer__bottom-inner">
+          <p class="footer__copyright">&copy; 2026 Thewconverts LLC. All rights reserved.</p>
+          <div class="footer__legal">
+            <a href="/#disclaimers">Disclaimers</a>
+            <a href="#privacy">Privacy Policy</a>
+            <a href="#terms">Terms</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
